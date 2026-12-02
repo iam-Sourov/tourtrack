@@ -3,8 +3,6 @@ import json
 import requests
 import datetime
 
-import utils.transport
-import utils.session
 # Force UTF-8 encoding for stdout (Fixes degree symbol  issues on Windows)
 if sys.stdout.encoding != 'utf-8':
     sys.stdout.reconfigure(encoding='utf-8')
